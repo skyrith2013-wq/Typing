@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 70vh;
+    width: 100vw;
+    background: rgb(14, 14, 14);
+}
+
+button {
+    height: 4vh;
+    width: 10vw;
+    margin-bottom: 2vh;
+    border-radius: 50px;
+    box-shadow: 0 0 5px rgb(30, 128, 0);
+    background: rgb(30, 128, 0);
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: scale 0.3s;
+}
+
+button:hover {
+    box-shadow: 0 0 20px rgb(30, 128, 0);
+    scale: 1.05;
+}
+
+.textarea {
+    background: rgb(27, 27, 27);
+    height: 20vh;
+    padding: 1vh;
+    font-size: 1.2rem;
+    width: 45vw;
+    border-radius: 5px;
+    font-weight: bold;
+    box-shadow: 0 0 2px white;
+}
+
+.text {
+    color: gray;
+}
+
+.textarea div {
+    display: inline;
+}
+
+input {
+    margin-top: 1.5vh;
+    height: auto;
+    width: 45vw;
+    border: none;
+    font-weight: bolder;
+    padding-left: 1vw;
+    padding-top: .9vh;
+    padding-bottom: .9vh;
+    border-radius: 5px;
+    background: rgb(27, 27, 27);
+    box-shadow: 0 0 2px white;
+    color: white;
+}
+
+.complete div {
+    height: 4vh;
+    width: 10vw;
+    margin-bottom: 2vh;
+    background: rgb(27, 27, 27);
+    color: white;
+    box-shadow: 0 0 2px white;
+    font-weight: bold;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.complete {
+    width: 45vw;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+@media (max-width: 1200px) {
+
+    .textarea,
+    .complete,
+    input {
+        scale: 1.4;
+    }
+
+    .complete {
+        margin-bottom: 5vh;
+    }
+
+    input {
+        margin-top: 7vh;
+    }
+
+    .complete button,
+    .complete div {
+        width: 13vw;
+        font-size: 1.6vw;
+    }
+}
+
+@media (max-width: 750px) {
+    .complete {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 1vh;
+    }
+
+    .complete button,
+    .complete div {
+        width: 45vw;
+        font-size: 2.5vw;
+        margin-bottom: 1vh;
+    }
+
+    .complete .acc {
+        margin-bottom: 3vh;
+    }
+
+    input {
+        scale: 1.5;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .complete button,
+    .complete div {
+        font-size: 4vw;
+    }
+}
